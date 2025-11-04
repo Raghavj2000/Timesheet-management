@@ -5,6 +5,8 @@
 *.xlsx
 *.xls
 .~lock.*
+jira_tasks.xlsx
+notion_tasks.xlsx
 
 # Python cache and compiled files
 __pycache__/
