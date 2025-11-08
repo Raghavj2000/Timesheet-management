@@ -7,6 +7,7 @@
 .~lock.*
 jira_tasks.xlsx
 notion_tasks.xlsx
+timesheet.xlsx
 
 # Python cache and compiled files
 __pycache__/
@@ -33,6 +34,7 @@ venv.bak/
 .DS_Store
 Thumbs.db
 desktop.ini
+nul
 
 # Distribution / packaging
 build/
