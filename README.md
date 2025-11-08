@@ -21,6 +21,9 @@ Syncs Jira tasks to Excel for current sprint tracking.
 ```bash
 python main.py
 ```
+https://id.atlassian.com/manage-profile/security/api-tokens
+
+use this to generate jira token
 
 **What it does:**
 - Fetches all issues from active BPLG sprint
