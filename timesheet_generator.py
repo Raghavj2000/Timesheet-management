@@ -449,8 +449,8 @@ def build_timesheet_sheet(ws, year, month, timesheet_data, first_day, last_day,
             cell = ws.cell(row=current_row, column=col)
             cell.border = thin_border
 
-            # Apply green fill for holidays
-            if is_holiday:
+            # Apply green fill for holidays (except Week column)
+            if is_holiday and col > 1:  # Skip Week column (col 1)
                 cell.fill = green_fill
 
             if col <= 6:
